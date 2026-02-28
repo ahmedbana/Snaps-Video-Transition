@@ -1,0 +1,5 @@
+# No extra Python packages required.
+# This node uses:
+#   - comfy_api  (bundled with ComfyUI core)
+#   - torch       (bundled with ComfyUI)
+# Both are already present in any standard ComfyUI installation.
